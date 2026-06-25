@@ -1,0 +1,144 @@
+.pageShell {
+  min-height: 100vh;
+  padding: 2rem 1rem 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.pagePanel {
+  width: min(1040px, 100%);
+  background: #f8fafc;
+  border-radius: 32px;
+  box-shadow: 0 28px 60px rgba(15, 23, 42, 0.14);
+  padding: 2rem;
+}
+
+.pageHeader {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.pageSummary {
+  min-width: 180px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 20px;
+  padding: 1rem 1.25rem;
+  text-align: right;
+}
+
+.summaryLabel {
+  margin: 0 0 0.35rem;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+}
+
+.summaryValue {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.hero,
+.content {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: #2563eb;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.title {
+  margin: 0;
+  font-size: clamp(2rem, 2.5vw, 2.75rem);
+}
+
+.subtitle {
+  margin: 0.75rem 0 0;
+  color: #475569;
+  max-width: 40rem;
+}
+
+.cardsGrid {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+
+.pageNav {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  color: #0f172a;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.pageNav:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.pageDots {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.pageDot {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 23, 42, 0.18);
+  background: #ffffff;
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.active {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+@media (min-width: 720px) {
+  .cardBody {
+    grid-template-columns: 1fr minmax(220px, 260px);
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .cardDetails {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+
+  .pageSummary {
+    text-align: right;
+  }
+}
